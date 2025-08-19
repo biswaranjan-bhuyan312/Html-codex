@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2022/01/job-portal-website-template.jpg?w=800&ssl=1",
+    "title": "JobEntry - Job Portal Website Template",
+    "price": "free",
+    "purchases": "22693 ",
+    "catagory": ["BUSINESS","CORPORATE"]
+  },
+  {
+    "id": 2,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2021/03/online-shop-website-template.jpg?w=800&ssl=1",
+    "title": "MultiShop - Online Shop Website Template",
+    "price": "free",
+    "purchases": "22415 ",
+    "catagory": ["ECOMMERCE"]
+  },
+  {
+    "id": 3,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2022/06/personal-portfolio-html-template.jpg?w=800&ssl=1",
+    "title": "ProMan - Personal Portfolio HTML Template",
+    "price": "free",
+    "purchases": "12345 ",
+    "catagory": ["PERSONAL"]
+  },
+  {
+    "id": 4,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2020/08/construction-company-website-template.jpg?w=800&ssl=1",
+    "title": "Builderz – Construction Company HTML Template",
+    "price": "free",
+    "purchases": "12552 ",
+    "catagory": ["TEMPLATE"]
+  },
+  {
+    "id": 5,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2021/07/startup-website-template.jpg?w=800&ssl=1",
+    "title": "CakeZone - Cake Shop Website Template",
+    "price": "free",
+    "purchases": "12500 ",
+    "catagory": ["RESTURANT & FOOD"]
+  },
+  {
+    "id": 6,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2021/07/startup-website-template.jpg?w=800&ssl=1",
+    "title": "Startup - Startup  Website Template",
+    "price": "free",
+    "purchases": "16882 ",
+    "catagory":["AGENCY","BUSINESS","CORPORATE"]
+  },
+  {
+    "id": 7,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2022/01/real-estate-html-template.jpg?w=800&ssl=1",
+    "title": "Makaan - Real Estate HTML Template",
+    "price": "free",
+    "purchases": "13169 ",
+    "catagory":["AGENCY","BUSINESS"]
+  },
+  {
+    "id": 8,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2021/11/elearning-html-template.jpg?w=800&ssl=1",
+    "title": "eLEARNING - elearning HTML Template",
+    "price": "free",
+    "purchases": "16754 ",
+    "catagory":["EDUCATION"]
+  }
+]
+

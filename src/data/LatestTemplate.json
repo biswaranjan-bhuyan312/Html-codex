@@ -1,0 +1,195 @@
+[
+  {
+    "id":1,
+    "image":"https://i0.wp.com/htmlcodex.com/wp-content/uploads/2025/07/interior-design-website-template-free.jpg?w=800&ssl=1",
+    "title":"iSTUDIO – Interior Design Website Template Free",
+    "price":"free",
+    "purchases":"57",
+    "catagory":["AGENCY","MAINTENANCE & SERVICE"]
+  },
+  {
+    "id": 2,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2025/04/welding-website-template.jpg?w=800&ssl=1",
+    "title": "WELDORK - Welding Website Template",
+    "price": "free",
+    "purchases": "2255 ",
+    "catagory":["BUISNESS","INDUSTRIAL","MAINTENANCE & SERVICE"]
+  },
+  {
+    "id": 3,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2025/03/chef-website-template.jpg?w=800&ssl=1",
+    "title": "CHEFER – Free Chef Website Template",
+    "price": "free",
+    "purchases": "2002 ",
+    "catagory":["RESTURANT & FOOD"]
+  },
+  {
+    "id": 4,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/11/fitness-website-template.jpg?w=800&ssl=1",
+    "title": "Fitness – Free Fitness Website Template",
+    "price": "free",
+    "purchases": "3290 ",
+    "catagory":["TEMPLATE"]
+  },
+  {
+    "id": 5,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/07/electrical-website-template.jpg?w=800&ssl=1",
+    "title": "Electra – Electrical Website Template",
+    "price": "free",
+    "purchases": "8311 ",
+    "catagory":["BUISNESS","INDUSTRIAL","PERSONAL"]
+  },
+  {
+    "id": 6,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/07/stock-market-website-template.jpg?w=800&ssl=1",
+    "title": "Stocker – Stock Market Website Template",
+    "price": "free",
+    "purchases": "7436 ",
+    "catagory":["AGENCY","CORPORATE"]
+  },
+  {
+    "id": 7,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/06/personal-portfolio-website-template.jpg?w=800&ssl=1",
+    "title": "Pigra – Personal Portfolio Website Template",
+    "price": "free",
+    "purchases": "5792 ",
+    "catagory":["PERSONAL"]
+  },
+  {
+    "id": 8,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/06/life-insurance-website-template.jpg?w=800&ssl=1",
+    "title": "LifeSure – Life Insurance Website Template",
+    "price": "free",
+    "purchases": "7071 ",
+    "catagory":["AGENCY","BUISNESS","CORPORATE"]
+  },
+  {
+    "id": 9,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/06/water-park-website-template.jpg?w=800&ssl=1",
+    "title": "WaterLand – Water Park Website Template",
+    "price": "free",
+    "purchases": "3933 ",
+    "catagory":["TEMPLATE","TRAVEL & TOURISM"]
+  },
+  {
+    "id": 10,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/05/drinking-water-website-template.jpg?w=800&ssl=1",
+    "title": "Acuas – Drinking Water Website Template",
+    "price": "free",
+    "purchases": "4910 ",
+    "catagory":["AGENCY","BUISNESS"]
+  },
+  {
+    "id": 11,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/05/car-rent-website-template.jpg?w=800&ssl=1",
+    "title": "Cental – Car Rent Website Template",
+    "price": "free",
+    "purchases": "7886 ",
+    "catagory":["AGENCY","BUISNESS","TEMPLATE"]
+  },
+  {
+    "id": 12,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/04/visa-immigration-website-template.jpg?w=800&ssl=1",
+    "title": "Travisa – Visa & Immigration Website Template",
+    "price": "free",
+    "purchases": "6184 ",
+    "catagory":["AGENCY","TRAVEL & TOURISM"]
+  },
+  {
+    "id": 13,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/04/building-construction-website-template.jpg?w=800&ssl=1",
+    "title": "Constra – Building Construction Website Template",
+    "price": "free",
+    "purchases": "6528 ",
+    "catagory":["AGENCY","BUISNESS","MAINTENANCE & SERVICE"]
+  },
+  {
+    "id": 14,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/03/investment-website-template.jpg?w=800&ssl=1",
+    "title": "Investa - Investment Website Template",
+    "price": "free",
+    "purchases": "5324 ",
+    "catagory":["AGENCY","BUISNESS","CORPORATE"]
+  },
+  {
+    "id": 15,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/03/dance-class-website-template.jpg?w=800&ssl=1",
+    "title": "JustDance – Dance Class Website Template",
+    "price": "free",
+    "purchases": "5542 ",
+    "catagory":["EDUCATION"]
+  },
+  {
+    "id": 16,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2024/02/saas-website-template.jpg?w=800&ssl=1",
+    "title": "Mailler – SaaS Business Website Template",
+    "price": "free",
+    "purchases": "5587 ",
+    "catagory":["AGENCY","BUISNESS"]
+  },
+  {
+        "id": 17,
+        "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2023/11/tourism-website-template.jpg?w=800&ssl=1",
+        "title": "Travela – Free Tourism Website Template",
+        "price": "free",
+        "purchases": "9176 ",
+        "catagory":["AGENCY","TRAVEL & TOURISM"]
+    },
+    {
+        "id": 18,
+        "image":"https://i0.wp.com/htmlcodex.com/wp-content/uploads/2023/12/physical-therapy-website-template.jpg?w=800&ssl=1",
+        "title": "Terapia – Physical Therapy Website Template",
+        "price": "free",
+        "purchases": "6893",
+        "catagory":["MEDICAL & HOSPITAL"] 
+    },
+    {
+        "id": 19,
+        "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2023/12/nature-website-template.jpg?w=800&ssl=1",
+        "title": "Environs – Environmental & Nature Website Template",
+        "price": "free",
+        "purchases": "3793",
+        "catagory":["NONPROFIT"]
+    },
+    {
+        "id": 20,
+        "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2023/11/html-magazine-template.jpg?w=800&ssl=1",
+        "title": "Newsers – Free HTML Magazine Template",
+        "price": "free",
+        "purchases": "6084 ",
+        "catagory":["NEWS & MAGAZINE"]
+    },
+    {
+        "id": 21,
+        "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2023/09/vegetable-website-template.jpg?w=800&ssl=1",
+        "title": "Fruitables – Vegetable Website Template",
+        "price":"free",
+        "purchases": "12685",
+        "catagory":["ECOMMERCE"]
+    },
+    {
+        "id": 22,
+        "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2023/11/wedding-bootstrap-template.jpg?w=800&ssl=1",
+        "title": "Mr&Mrs – Free Wedding Bootstrap Template",
+        "price": "free",
+        "purchases": "3341 ",
+        "catagory":["WEDDING"]
+    },
+    {
+        "id": 23,
+        "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2023/11/spa-website-template.jpg?w=800&ssl=1",
+        "title": "Sparlex – Beauty & Spa Website Template",
+        "price": "free",
+        "purchases": "4840 ",
+        "catagory":["BEAUTY & HAIR"]
+    },
+    {
+        "id": 24,
+        "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2023/09/daycare-website-template.jpg?w=800&ssl=1",
+        "title": "BabyCare – Free Daycare Website Template",
+        "price": "free",
+        "purchases": "5204 ",
+        "catagory":["EDUCATION"]
+    }
+]
+

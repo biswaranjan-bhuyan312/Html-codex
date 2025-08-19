@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2022/05/DGcom.jpg?w=800&ssl=1",
+    "title": "DGcom – Web Design Agency HTML Template Pro",
+    "price": "$24.00",
+    "purchases": 33,
+    "catagory": "PREMIUM TEMPLATE"
+  },
+  {
+    "id": 2,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2022/03/architecture-html-template-pro.jpg?w=800&ssl=1",
+    "title": "Arkitektur – Architecture HTML Template Pro",
+    "price": "$29.00",
+    "purchases": 35,
+    "catagory": "PREMIUM TEMPLATE"
+  },
+  {
+    "id": 3,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2021/11/hotel-html-template.jpg?w=800&ssl=1",
+    "title": "Hotelier – Hotel HTML Template Pro",
+    "price": "$29.00",
+    "purchases": 38,
+    "catagory": "PREMIUM TEMPLATE"
+  },
+  {
+    "id": 4,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2021/08/construction-company-html-template.jpg?w=800&ssl=1",
+    "title": "Builderz – Construction Company HTML Template",
+    "price": "$39.00",
+    "purchases": 36,
+    "catagory": "PREMIUM TEMPLATE"
+  },
+  {
+    "id": 5,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2021/08/startup-company-website-template.jpg?w=800&ssl=1",
+    "title": "Stratup - Stratup Company Website Template",
+    "price": "$29.00",
+    "purchases": 159,
+    "catagory": "PREMIUM TEMPLATE"
+  },
+  {
+    "id": 6,
+    "image": "https://i0.wp.com/htmlcodex.com/wp-content/uploads/2021/11/bundle-lg.png?w=800&ssl=1",
+    "title": "bundle - One Bundle 4 HTML5 Templates - 60% OFF",
+    "price": "$49.00",
+    "purchases": 76,
+    "catagory": "PREMIUM TEMPLATE"
+  }
+  
+]
+
